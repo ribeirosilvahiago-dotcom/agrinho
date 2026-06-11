@@ -1,0 +1,20 @@
+// Seleção dos elementos do DOM
+const themeToggle = document.getElementById('theme-toggle');
+const actionBtn = document.getElementById('action-btn');
+const message = document.getElementById('message');
+
+// Funcionalidade 1: Alternar Modo Escuro / Claro
+themeToggle.addEventListener('click', () => {
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+    
+    if (currentTheme === 'dark') {
+        document.documentElement.removeAttribute('data-theme');
+    } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+    }
+});
+
+// Funcionalidade 2: Exibir mensagem ao clicar no botão principal
+actionBtn.addEventListener('click', () => {
+    message.classList.toggle('hidden');
+});
